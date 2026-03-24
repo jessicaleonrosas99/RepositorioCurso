@@ -1,0 +1,27 @@
+package com.mx.ClaseCuenta;
+
+public class CuentaAhorro extends Cuenta{
+
+	private double tasaInteres;
+
+	public CuentaAhorro() {
+		super();
+	}
+
+	
+	public CuentaAhorro(String titular, Double cantidad, double tasaInteres) {
+		super(titular, cantidad); //llama al constructor de la clase padre
+		this.tasaInteres = tasaInteres;
+	}
+
+
+	public double getTasaInteres() {
+		return tasaInteres;
+	}
+
+	public void setTasaInteres(double tasaInteres) {
+		this.tasaInteres = tasaInteres;
+	}
+	
+	
+}

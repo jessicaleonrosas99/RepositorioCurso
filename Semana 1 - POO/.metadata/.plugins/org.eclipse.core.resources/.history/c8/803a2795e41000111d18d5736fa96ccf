@@ -1,0 +1,25 @@
+package com.mx.Alumnos;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		Alumno alum1 = new Alumno("Jessica", "CUH", 18, 5453, 7713910643L);
+		Alumno alum2 = new Alumno("Jose", "CUH", 20, 5454, 77135678320L);
+		Alumno alum3 = new Alumno("Sam", "CUH", 21, 3221, 7716754321L);
+		
+		List<Alumno> lista = new ArrayList<Alumno>();
+		
+		Alumno alumn = null;
+	
+		lista.add(alum1);
+		lista.add(alum2);
+		lista.add(alum3);
+		
+		System.out.println(lista);
+
+	}
+
+}

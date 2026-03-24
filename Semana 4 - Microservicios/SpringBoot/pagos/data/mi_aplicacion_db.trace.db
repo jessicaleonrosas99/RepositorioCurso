@@ -1,0 +1,20 @@
+2026-03-20 11:35:06.218303-06:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"
+Syntax error in SQL statement "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"; SQL statement:
+alter table if exists pagos alter column metodo set data type NVARCHAR2(20) NOT NULL [42000-240]
+2026-03-20 11:40:34.797543-06:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"
+Syntax error in SQL statement "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"; SQL statement:
+alter table if exists pagos alter column metodo set data type NVARCHAR2(20) NOT NULL [42000-240]
+2026-03-20 14:17:08.047647-06:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"
+Syntax error in SQL statement "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"; SQL statement:
+alter table if exists pagos alter column metodo set data type NVARCHAR2(20) NOT NULL [42000-240]
+2026-03-20 16:08:22.172031-06:00 jdbc[3]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"
+Syntax error in SQL statement "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"; SQL statement:
+alter table if exists pagos alter column metodo set data type NVARCHAR2(20) NOT NULL [42000-240]
+2026-03-20 16:15:50.048195-06:00 jdbc[13]: exception
+org.h2.jdbc.JdbcSQLSyntaxErrorException: Error de Sintaxis en sentencia SQL "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"
+Syntax error in SQL statement "alter table if exists pagos alter column metodo set data type NVARCHAR2(20) [*]NOT NULL"; SQL statement:
+alter table if exists pagos alter column metodo set data type NVARCHAR2(20) NOT NULL [42000-240]

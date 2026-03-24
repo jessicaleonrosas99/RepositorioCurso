@@ -1,0 +1,26 @@
+<div class="container mt-4">
+  <h2>Guardar Rol</h2>
+
+  <form (ngSubmit)="guardar()" #form="ngForm">
+
+    <!-- PRIVILEGIO -->
+    <div class="mb-3">
+      <input 
+        type="text"
+        [(ngModel)]="rol.privilegio"
+        name="privilegio"
+        class="form-control"
+        placeholder="Nombre del Rol"
+        required>
+    </div>
+
+    <!-- BOTÓN -->
+    <button 
+      type="submit"
+      class="btn btn-success"
+      [disabled]="form.invalid">
+      Guardar
+    </button>
+
+  </form>
+</div>

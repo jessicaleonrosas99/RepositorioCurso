@@ -1,0 +1,67 @@
+Ejercicios POO 
+
+com.mx forma de estructurar paquetes
+
+break 10:00 am
+
+miércoles y jueves a las 4
+
+hacer el menu interactivo para la actividad de practica1
+usando las siguientes opciones
+
+1. Agregar
+2. Mostrar
+3. editar
+4. buscar por atributo(ejemplo por nombre)
+5. eliminar por atributo(ejemplo por nombre)
+6. contar
+7. limpiar
+8. salir
+extra: Agregar validaciones, si al agregar el objeto ya existe, no se podra agregar
+editar y eliminar, si el objeto no existe, retornar mensaje, que el objeto que se intenta editar o eliminar no se puede eliminar porque no existe
+
+actividad: realizar un nuevo poryecto con el nombre actividad2, realizar lo que hizo en clase, con un objeto diferente y usar ifual interface, implementacion y todas las pruebas con por lo menos 5 instancias diferents
+
+Realizar el menu interactivo para al actividad 2
+con las siguientes operaciones 
+
+1. create
+2. read
+3. update
+4. delete por atributo
+5. find por atributo
+6. count
+7. exit
+extra agregar validaciones, no pueden existri duplicados
+
+--hacer de los 3 imlementacion para esos
+verificar que función 
+crear,leer,actualizar
+usando una lista
+
+acativdad: Crear un nuevo poryecto llamado paractica 4: en el que van a realizar ;a replicacion del ejercicio pero usando un LISTA Generica :
+pueden usar entidades declardas en anteriores proyectos,
+pero deberan realizar por los menos 3 instancias de cada objeto y verificar que cada implementacion por objeto funciones con las pruebas , create, read, update, delete y find
+
+parametrizado -- constructores
+método concreto
+
+checar como hice la practica 7 sobre lo de void 
+
+
+// relizar los siguientes ejercicios para expresiones lambda 
+/*
+ * 1.- filtar los alumnos que tengan una edad mayor a 22
+ * 2.- filtrar los alumnos cuyo nombre comienza con la letra "A"
+ * 3.- ordenar los alumnos por su nombre( a ala z)
+ * 4.- contar los alumnos de la cerrera de medicina
+ * 5.- mapear los nombres a mayausculas( osea cambiar el nombre de los alumnos a lestras ayuscular)
+ * 6.- calcular el promedio de las edades de los alumno
+ * 
+ * */
+
+Usar arreglo en vez de lista
+mañana a medio dia entregar examen
+instalar lo que mande
+
+Examen POO -Jessica leon rosas

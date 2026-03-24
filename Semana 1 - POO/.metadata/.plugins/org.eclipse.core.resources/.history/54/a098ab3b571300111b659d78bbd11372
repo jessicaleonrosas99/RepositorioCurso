@@ -1,0 +1,8 @@
+package com.mx.ClaseCuenta;
+
+public class CalcularInteres extends Cuenta{
+	double interes = getCantidad() * tasaInteres / 100;
+
+    System.out.println("Interés generado: " + interes);
+
+}

@@ -1,0 +1,15 @@
+Streams
+
+filter() → Filtra datos
+
+map() → Transforma datos
+
+sorted() → Ordena
+
+count() → Cuenta
+
+mapToInt() → Convierte a números
+
+average() → Promedio
+
+forEach() → Recorre e imprime

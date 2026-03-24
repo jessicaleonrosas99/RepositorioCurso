@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<qualifiedTypeNameHistroy>
+    <fullyQualifiedTypeName name="com.mx.Celulares.Celular"/>
+    <fullyQualifiedTypeName name="com.mx.Alumnos.Alumno"/>
+    <fullyQualifiedTypeName name="java.util.Scanner"/>
+    <fullyQualifiedTypeName name="com.mx.Television.Television"/>
+    <fullyQualifiedTypeName name="java.util.InputMismatchException"/>
+    <fullyQualifiedTypeName name="com.mx.Empleado.Empleado"/>
+    <fullyQualifiedTypeName name="Cliente.Cliente"/>
+    <fullyQualifiedTypeName name="Principal.IMetodos"/>
+    <fullyQualifiedTypeName name="Entidades.Fruta"/>
+    <fullyQualifiedTypeName name="Implementacion.ImplementacionFruta"/>
+    <fullyQualifiedTypeName name="java.lang.Object"/>
+    <fullyQualifiedTypeName name="com.sun.org.apache.xalan.internal.xsltc.compiler.sym"/>
+    <fullyQualifiedTypeName name="Entidades.Alumno"/>
+    <fullyQualifiedTypeName name="java.awt.List"/>
+    <fullyQualifiedTypeName name="Entidades.Juguete"/>
+    <fullyQualifiedTypeName name="com.sun.security.ntlm.Client"/>
+    <fullyQualifiedTypeName name="Implementacion.ImplementacionGenerica"/>
+    <fullyQualifiedTypeName name="Implementacion.ImplementacionCliente"/>
+    <fullyQualifiedTypeName name="Entidades.Cliente"/>
+    <fullyQualifiedTypeName name="Implementacion.ImplementacionAlumno"/>
+    <fullyQualifiedTypeName name="java.util.HashMap"/>
+    <fullyQualifiedTypeName name="com.mx.ClaseAbstracta.Profesionista"/>
+    <fullyQualifiedTypeName name="com.mx.Vehiculo.Auto"/>
+    <fullyQualifiedTypeName name="com.mx.Vehiculo.Motocicleta"/>
+    <fullyQualifiedTypeName name="com.mx.Vehiculo.Camion"/>
+    <fullyQualifiedTypeName name="java.lang.FunctionalInterface"/>
+    <fullyQualifiedTypeName name="java.util.ArrayList"/>
+    <fullyQualifiedTypeName name="java.util.List"/>
+    <fullyQualifiedTypeName name="Entidad.Alumno"/>
+    <fullyQualifiedTypeName name="jdk.internal.org.jline.terminal.TerminalBuilder.SystemOutput"/>
+</qualifiedTypeNameHistroy>

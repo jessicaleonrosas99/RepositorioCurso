@@ -1,0 +1,19 @@
+actividad, replicar lo visto en clase con otra entidad, crear el proyecto desde spring initializr, ir realizando todos los comentarios que se ocuparon en clase. 
+extra, agregar validaciones, no pueden axitir duplicados, si no existe no se puede eliminar ni editar, y retornar un body en la respuesta htttp, si no existe, retornar, "no se puede eliminar" s
+
+/*PRACTICA 3 CLAUSULAS JOIN:
+1.- CREAR LA TABLA CLIENTE(ID_CLIENTE, NOMBRE, CIUDAD)
+2.- CREAR LA TABLA PEDIDO(ID_PEDIDO, FECHA, MONTO, CLIENTE_ID)
+3.- AGREGAR POR LO MENOS 5 REGISTROS EN CADA TABLA, USA ALGUNOS VALORES NULOS PARA VISUALIZAR FUNCIONAMIENTO DE JOINS
+4.- REALIZA LAS SIGUEINTES CONSULTAS CON CLAUSULAS JOIN
+    1.MOSTRAR LOS CLIENTES QUE TIENEN PEDIDOS Y EL MONTO DE CADA PEDIDO
+    2.MOSTRAR TODOS LOS CLIENTES Y  SUS PEDIDOS , Y AUNQUE NO LOS TENGAN
+    3.MOSTRAR TODOS LOS CLIENTES QUE NO TENGAN PEDIDOS
+    4.MOSTRAR LOS PEDIDOS CON LOS CLIENTES, Y AUNQUE NO TENGAN
+    5.MOSTRAR LOS PEDIDOS SIN CLIENTES
+    6.MOSTRAR TODOS LOS PEDIDOS Y TODOS LOS CLIENTES
+    7.MOSTRAR TODOS LOS PEDIDOS SIN CLIENTES Y TODOS LOS CLIENTES SIN PEDIDOS
+*/
+
+tabla medicamento
+sin crud puro procedimiento almacenado, solo listar 

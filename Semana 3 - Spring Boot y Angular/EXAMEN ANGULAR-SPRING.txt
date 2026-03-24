@@ -1,0 +1,71 @@
+EXAMEN ANGULAR-SPRING
+
+PARTE DE SPRING
+Dominio
+Usuario
+Rol
+
+Repository
+IUsuarioRepository
+IRolRepository
+
+Service
+IUsuarioService
+IRolService
+
+UsuarioServiceImpl
+RolServiceImpl
+
+Controller que recibe las peticiones HTTP con los metodos
+UsuarioController
+RolController
+
+Controller	recibe peticiones
+Service		lógica
+Repository	base de datos
+
+PARTE DE ANGULAR
+entidades con su .ts, app.routes.ts, app.config.ts, servicews(
+app.html
+usuario-listar.ts y el HTML
+
+
+Configuramos los componentes
+Roles
+
+rol-listar.ts / rol-listar.html
+
+Muestra la lista de roles en una tabla.
+
+Llama a ServiceWS.listarRoles() al iniciar (ngOnInit) para obtener los datos del backend.
+
+Botón “Nuevo Rol” redirige a rol-guardar usando Router.navigate.
+
+rol-guardar.ts / rol-guardar.html
+
+Formulario para ingresar un nuevo rol (privilegio).
+
+Al dar “Guardar”, envía los datos al backend usando ServiceWS.guardarRol().
+
+Después de guardar, redirige automáticamente a la lista de roles (listarRol).
+
+Usuarios
+
+usuario-listar.ts / usuario-listar.html
+
+Similar a roles, muestra todos los usuarios en una tabla.
+
+Llama a ServiceWS.listarUsuarios() en ngOnInit().
+
+Botón “Nuevo Usuario” redirige a usuario-guardar.
+
+usuario-guardar.ts / usuario-guardar.html
+
+Formulario para registrar un nuevo usuario.
+
+Envía todos los datos del usuario al backend (ServiceWS.guardarUsuario()).
+
+Al guardar, redirige automáticamente a la lista de usuarios (listarUsuario).
+
+
+

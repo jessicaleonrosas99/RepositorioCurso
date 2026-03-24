@@ -1,0 +1,25 @@
+<h2>Editar Usuario</h2>
+
+<form (ngSubmit)="guardarCambios()">
+  <div class="mb-2">
+    <label>Nombre:</label>
+    <input type="text" [(ngModel)]="usuario.nombre" name="nombre" class="form-control" required />
+  </div>
+
+  <div class="mb-2">
+    <label>Apellido Paterno:</label>
+    <input type="text" [(ngModel)]="usuario.app" name="app" class="form-control" />
+  </div>
+
+  <div class="mb-2">
+    <label>Apellido Materno:</label>
+    <input type="text" [(ngModel)]="usuario.apm" name="apm" class="form-control" />
+  </div>
+
+  <div class="mb-2">
+    <label>Correo:</label>
+    <input type="email" [(ngModel)]="usuario.correo" name="correo" class="form-control" />
+  </div>
+
+  <button type="submit" class="btn btn-primary">Guardar Cambios</button>
+</form>

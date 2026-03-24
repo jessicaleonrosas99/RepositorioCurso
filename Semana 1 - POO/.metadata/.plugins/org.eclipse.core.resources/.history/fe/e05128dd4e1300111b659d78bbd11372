@@ -1,0 +1,25 @@
+package EstaticosYConstantes;
+
+public class Principal {
+	
+	//miembro Estatico:Metodos o atributos que se asocian a una clase en lugar de una instancia
+	//miembros constantes:son variables que durante la ejecucion no cambian
+	
+	//miembro estatico:variable asociada a una clase
+	public static String frase1 = "Miembro estatico";
+	
+	//Constante o variable final:No cambia despues de la inicializacion
+	public final String frase2 = "Variable final constante";
+	
+	//Constante estatica: variable final asociada a una clase
+	public static final String frase3 = "Varieble final estatica";
+
+	public static void main(String[] args) {
+		
+		//acceso a miembros estaticos, directamente de mi clase
+		System.out.println(frase1);
+		System.out.println(frase3);
+
+	}
+
+}

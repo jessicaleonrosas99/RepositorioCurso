@@ -1,0 +1,68 @@
+<div class="container">
+
+  <!-- FORMULARIO -->
+  <div class="card mt-3">
+
+    <div class="card-header">
+      <h2>Registrar / Editar Celulares</h2>
+    </div>
+
+    <div class="card-body">
+
+      <form>
+
+        <div class="form-group">
+          <label>MARCA</label>
+          <input type="text" name="marca" class="form-control"
+          [(ngModel)]="celular.marca">
+        </div>
+
+        <div class="form-group">
+          <label>MODELO</label>
+          <input type="text" name="modelo" class="form-control"
+          [(ngModel)]="celular.modelo">
+        </div>
+
+        <div class="form-group">
+          <label>RAM</label>
+          <input type="number" name="ram" class="form-control"
+          [(ngModel)]="celular.ram">
+        </div>
+
+        <div class="form-group">
+          <label>PROCESADOR</label>
+          <input type="text" name="procesador" class="form-control"
+          [(ngModel)]="celular.procesador">
+        </div>
+
+        <div class="form-group">
+          <label>ALMACENAMIENTO</label>
+          <input type="text" name="almacenamiento" class="form-control"
+          [(ngModel)]="celular.almacenamiento">
+        </div>
+
+        <div class="form-group">
+          <label>PRECIO</label>
+          <input type="number" name="precio" class="form-control"
+          [(ngModel)]="celular.precio">
+        </div>
+
+        <br>
+
+        <!-- BOTONES -->
+        <button type="button" class="btn btn-success"
+        (click)="guardar()">
+        Guardar
+        </button>
+
+        <button type="button" class="btn btn-primary"
+        (click)="actualizar()">
+        Actualizar
+        </button>
+
+      </form>
+
+    </div>
+  </div>
+
+</div>

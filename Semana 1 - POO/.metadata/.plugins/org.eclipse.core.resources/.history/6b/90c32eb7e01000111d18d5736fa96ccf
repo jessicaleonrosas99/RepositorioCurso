@@ -1,0 +1,71 @@
+package com.mx.Celulares;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		// metodo que nos permite ejecutar el programa, y nos permite visualizar
+		//una consola acciones que indiquemos
+		//es una estructura que nos va a permitir mandar a ejecutar el programa
+
+		//instanciar, crear un objeto con la clase que define el objeto
+		//llamamos al constructor parametrizados con la palabra reservada new y poder
+		//definir mi objeto, y automaticamente cel1, puede usar todos los metodos
+		//declarados en la clase de Celular, Ctrl espacio lo genera para autocompletar el constructor
+		Celular cel1 = new Celular("Huawei", "P30", "12345", "Negro", 1500.50);
+		Celular cel2 = new Celular("Oppo", "Find X9 Pro", "65468485445" , "blanco", 30000d);
+		Celular cel3 = new Celular("Motorola", "Edge 40 Pro", "17209876", "Negro", 11657.34);
+		Celular cel4 = new Celular("Motorola","Razr","5856548585","Azul",24500.25);
+		Celular cel5 = new Celular("Apple", "12 Pro Max", "3242332", "morado", 43424.00);
+		Celular cel6= new Celular("Google", "Pixel 10","2158458484", "negro", 10000);
+		
+		//creacion de una lista: Es una estructura de datos ordenada.
+		/*sintaxis: List<Objeto> nombreLista = new ArrayList<Objeto>();
+		* List -> es una biblioteca de java.util
+		* <> -> operador diamante
+		* <objeto> se define sobre que objeto sera la lista
+		* nombreLista-> es el nombre de la lista y es generado por el programafot
+		* new -> es una palabra reservada que llama a un constructor
+		* ArrayList -> es el tipo de arreglo que vamos a utilizar para la lista,
+		* lista y me ofrece metodos como add, remove, set, get
+		* */
+		List<Celular> lista = new ArrayList<Celular>();
+		//java.util, en java se conoce como operador diamante
+		
+		//crear un objeto auxiliar
+		Celular celu= null; //al ser nulo, cuando lo ocupe, podra tener el valor
+		//que yo le indique
+		
+		//agregar elementos a la lista
+		lista.add(cel1);
+		lista.add(cel2);
+		lista.add(cel3);
+		lista.add(cel4);
+		lista.add(cel5);
+		lista.add(cel6);
+		
+		//imprimir la informacion de la lista o mostrar
+		System.out.println(lista); //syso
+		
+		//buscar un elemento especifico en la lista
+		System.out.println("BUSQUEDA");
+		celu = lista.get(0); //las listas se manejan por indices y empiezan en la posicion 0
+		System.out.println("Este es el objeto encontrado\n" + celu);
+		
+		//editar
+		System.out.println("EDITAR");
+		celu = lista.get(1);
+		celu.setColor("Amazul");
+		celu.setPrecio(1);
+		System.out.println("Objeto editado\n" + celu);
+		
+		//eliminar
+		System.out.println("ELIMINAR");
+		lista.remove(5);
+		System.out.println("lista actualizada\n" + lista);
+		
+	}
+
+}

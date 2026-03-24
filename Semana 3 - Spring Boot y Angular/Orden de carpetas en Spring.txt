@@ -1,0 +1,27 @@
+Orden de carpetas en Spring
+Dominio
+Interface
+IHijoRepository
+IPadreRepository
+IHijoService
+IPadreService
+IHijoServiceImp
+IPadreServiceImp
+Controller
+
+angular
+EDITAR
+listar-celular.html se agrego botón editar
+Método editar en el componente listar-celular.ts
+En app.routes.ts definimos la ruta
+en editar-celular.ts añadi un método que lee el id en editar
+en service-ws.ts se genero el método buscarCelular que envía la URL al backend para pedir un celular por su ID.
+
+.ts lógica del componente (métodos, variables, servicios, ngOnInit)
+.HTML estructura visual (formulario, tabla, botones)
+
+ELIMINAR
+service-ws.ts //AGREGAMOS METODO PARA ELIMINAR UN CELULAR POR ID
+en listar-celular.ts cree el método eliminar
+se crea el botón en listar-celular.html que elimina por id
+

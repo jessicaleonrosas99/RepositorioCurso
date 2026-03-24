@@ -1,0 +1,3 @@
+actividad, replicar lo visto en clase con otra entidad, crear el proyecto desde spring initializr, ir realizando todos los comentarios que se ocuparon en clase. 
+extra, agregar validaciones, no pueden axitir duplicados, si no existe no se puede eliminar ni editar, y retornar un body en la respuesta htttp, si no existe, retornar, "no se puede eliminar" s
+

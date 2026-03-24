@@ -1,0 +1,51 @@
+<div class="container">
+  <div class="card">
+    <div class="car-header"><h1>Registrar Celulares</h1></div>
+      <div class="card-body">
+        <th>Ingresa los datos del nuevo Celular</th>
+
+        <form>
+          <div class="form-group">
+            <label form="marca">MARCA</label>
+            <input type="text" name="marca", class="form-control", placeholder="Ingresa el celular "
+              [(ngModel)]="celular.marca">
+          </div>
+
+          <div class="form-group">
+            <label form="modelo">MODELO</label>
+            <input type="text" name="modelo", class="form-control", placeholder="Ingresa el modelo del celular"
+              [(ngModel)]="celular.modelo">
+          </div>
+
+          <div class="form-group">
+            <label form="ram">RAM</label>
+            <input type="number" name="ram", class="form-control", placeholder="Ingrese la ram del celular"
+              [(ngModel)]="celular.ram">
+          </div>
+
+          <div class="form-group">
+            <label form="procesador">PROCESADOR</label>
+            <input type="text" name="procesador", class="form-control", placeholder="Ingresa el procesador del celular"
+              [(ngModel)]="celular.procesador">
+          </div>
+
+          <div class="form-group">
+            <label form="almacenamiento">MARCA</label>
+            <input type="text" name="almacenamiento", class="form-control", placeholder="Ingresa el almacenamiento "
+              [(ngModel)]="celular.almacenamiento">
+          </div>
+
+          <div class="form-group">
+            <label form="precio">PRECIO</label>
+            <input type="number" name="precio", class="form-control", placeholder="Ingresa el precio del celular"
+              [(ngModel)]="celular.precio">
+          </div>
+
+          <div>
+            <button type="button" class="btn btn-success"(click)="guardar()">Guardar</button>
+          </div>
+
+        </form>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,60 @@
+<nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+
+  <div class="container-fluid">
+
+    <a class="navbar-brand">Sistema</a>
+
+    <div class="collapse navbar-collapse">
+
+      <ul class="navbar-nav">
+
+        <!-- USUARIOS -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Usuarios
+          </a>
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" routerLink="/listarUsuario">
+                Listar Usuarios
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="/guardarUsuario">
+                Guardar Usuario
+              </a>
+            </li>
+          </ul>
+        </li>
+
+        <!-- ROLES -->
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" data-bs-toggle="dropdown">
+            Roles
+          </a>
+          <ul class="dropdown-menu">
+            <li>
+              <a class="dropdown-item" routerLink="/listarRol">
+                Listar Roles
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" routerLink="/guardarRol">
+                Guardar Rol
+              </a>
+            </li>
+          </ul>
+        </li>
+
+      </ul>
+
+    </div>
+
+  </div>
+
+</nav>
+
+<!-- AQUÍ SE CARGAN LOS COMPONENTES -->
+<div class="container mt-4">
+  <router-outlet></router-outlet>
+</div>

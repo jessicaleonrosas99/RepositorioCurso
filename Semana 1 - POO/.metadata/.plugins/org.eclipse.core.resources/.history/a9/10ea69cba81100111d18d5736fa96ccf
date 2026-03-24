@@ -1,0 +1,52 @@
+package com.mx.Television;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		//instancias
+		Television tele1 = new Television("Samsung", "neo", 54,4,6756);
+		Television tele2 = new Television("LG", "QNED", 59,7,4342);
+		Television tele3 = new Television("Sony", "neo", 75,3,7667);
+		Television tele4 = new Television("TCL", "neo", 43,2,3235);
+		Television tele5 = new Television("Hisense", "oled", 76,1,4242);
+
+		//instancia implementacion
+		Implementacion imp = new Implementacion();
+		
+		//objeto auxiliar
+		Television auxT = null;
+		
+		//crear
+		imp.create(tele1);
+		imp.create(tele2);
+		imp.create(tele3);
+		imp.create(tele4);
+		imp.create(tele5);
+		
+		//leer
+		imp.read();
+		
+		//buscar
+		System.out.println("----BUSCAR----");
+		auxT=imp.find(1);
+		System.out.println("Objeto encontrado\n " + auxT);
+		
+		//editar
+		System.out.println("----EDITAR----");
+		auxT=imp.find(1);
+		auxT.setMarca("Xiaomi");
+		imp.update(1, tele3);
+		System.out.println("Objeto editado\n" + auxT);
+		
+		//eliminar
+		imp.delete(0);
+		System.out.println("Lista actualizada");
+		imp.read();
+		
+		//contar
+		System.out.println("----CONTAR----");
+		imp.contar();
+		
+	}
+
+}

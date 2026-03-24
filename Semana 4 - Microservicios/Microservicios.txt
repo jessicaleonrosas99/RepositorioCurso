@@ -1,0 +1,25 @@
+Microservicios 
+
+Conexiones
+Entity--Producto
+DTOS
+Exceptions
+Handlers
+Repository
+Controller
+
+
+ya conecte mis 2 microservicios cliente y pedidos, ahora lo que tengo que hacer es utilizar la comunicacion asincrona, que va a ser especificamente detalle pedidos llevar la referencia, hacer relacion de pedidos con id producto, solo me piden hacer el id producto, tengo que hacer solamente la relacion de id producto, la configuracion de la asincrona la debe llevar producto tengo que poner la clase restemplate en producto, hacer mi detalle pedidoDTO, generar clase de Restconfig dentro de los dto tengo que agregar detalle pedido DTO despues mi service, despues la comunicacion htpp, como se va a mostrar, controlador de productos agregar una ruta que muestra el servicio de detalle pedido utilizar el h2, el advice, esto es para practicar la comunicacion asincrona usando el restemplate para comunicarme con producto
+
+Agregue productoId en Pedido
+DTO DETALLE PEDIDO que trae productoId y el objeto producto usando RestTemplate.
+Service restconfig
+Agregue el Autowired y el metodo para obtener detalle en el PedidoService, que trae productoId y el objeto producto usando RestTemplate.
+igual se arego el método en el microservicio de producto
+En pedido request actualizo el dto para enviar el productoId al crear un pedido
+
+
+
+pedidos editar y eliminar
+
+

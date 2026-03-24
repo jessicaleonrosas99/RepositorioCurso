@@ -1,0 +1,93 @@
+<div class="container mt-4">
+  <h2>Guardar Usuario</h2>
+
+  <form (ngSubmit)="guardar()" #form="ngForm">
+
+    <!-- NOMBRE -->
+    <div class="mb-3">
+      <input
+        type="text"
+        [(ngModel)]="usuario.nombre"
+        name="nombre"
+        class="form-control"
+        placeholder="Nombre"
+        required>
+    </div>
+
+    <!-- APELLIDO PATERNO -->
+    <div class="mb-3">
+      <input
+        type="text"
+        [(ngModel)]="usuario.app"
+        name="app"
+        class="form-control"
+        placeholder="Apellido Paterno"
+        required>
+    </div>
+
+    <!-- APELLIDO MATERNO -->
+    <div class="mb-3">
+      <input
+        type="text"
+        [(ngModel)]="usuario.apm"
+        name="apm"
+        class="form-control"
+        placeholder="Apellido Materno"
+        required>
+    </div>
+
+    <!-- SEXO -->
+    <div class="mb-3">
+      <select
+        [(ngModel)]="usuario.sexo"
+        name="sexo"
+        class="form-select">
+        <option value="" disabled selected>Selecciona sexo</option>
+        <option value="M">Masculino</option>
+        <option value="F">Femenino</option>
+      </select>
+    </div>
+
+    <!-- FECHA NACIMIENTO -->
+    <div class="mb-3">
+      <input
+        type="date"
+        [(ngModel)]="usuario.fechaNacimiento"
+        name="fechaNacimiento"
+        class="form-control"
+        required>
+    </div>
+
+    <!-- ROL (MEJOR CON SELECT) -->
+    <div class="mb-3">
+      <select
+        [(ngModel)]="usuario.rol.idRol"
+        name="rol"
+        class="form-select"
+        required>
+
+        <option value="" disabled selected>Selecciona Rol</option>
+
+        <!-- SI YA TRAES LOS ROLES -->
+        <option *ngFor="let r of roles" [value]="r.idRol">
+          {{r.privilegio}}
+        </option>
+
+        <!-- SI NO TIENES ROLES, USA ESTO TEMPORAL -->
+        <!--
+        <option [value]="1">ADMIN</option>
+        <option [value]="2">USER</option>
+        -->
+      </select>
+    </div>
+
+    <!-- BOTÓN -->
+    <button
+      type="submit"
+      class="btn btn-primary"
+      [disabled]="form.invalid">
+      Guardar
+    </button>
+
+  </form>
+</div>

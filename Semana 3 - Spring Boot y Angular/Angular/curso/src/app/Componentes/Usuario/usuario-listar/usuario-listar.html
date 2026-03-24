@@ -1,0 +1,40 @@
+<div class="container mt-4">
+  <h2>Lista Usuarios</h2>
+
+  <table class="table table-bordered table-hover" *ngIf="usuarios.length > 0">
+    <thead class="table-dark">
+      <tr>
+        <th>ID</th>
+        <th>Nombre</th>
+        <th>App</th>
+        <th>Apm</th>
+        <th>Correo</th>
+        <th>Sexo</th>
+        <th>Rol</th>
+        <th>Acciones</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr *ngFor="let u of usuarios">
+        <td>{{u.idUsuario}}</td>
+        <td>{{u.nombre}}</td>
+        <td>{{u.app}}</td>
+        <td>{{u.apm}}</td>
+        <td>{{u.correo}}</td>
+        <td>{{u.sexo}}</td>
+        <td>{{u.rol?.privilegio}}</td>
+        <td>
+        <button class="btn btn-primary mb-3" (click)="nuevo()">
+          Nuevo Usuario
+        </button>
+        <button class="btn btn-warning btn-sm" (click)="editarUsuario(u)">
+          Editar
+        </button>
+          <button class="btn btn-danger btn-sm" (click)="eliminarUsuario(u)">Eliminar</button>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div *ngIf="usuarios.length === 0">No hay usuarios cargados.</div>
+</div>

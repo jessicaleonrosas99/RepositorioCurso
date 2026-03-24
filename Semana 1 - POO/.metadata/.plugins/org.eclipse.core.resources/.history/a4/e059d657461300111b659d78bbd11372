@@ -1,0 +1,24 @@
+package com.mx.Empleado;
+
+public class EmpleadoPorHora extends Empleado{
+
+	public void EmpleadoPorHoras(String nombre, int edad, double salario) {
+    }
+
+	    @Override
+	    public void calcularBono() {
+
+	        double bono = 0;
+
+	        if (getEdad() > 25) {
+	            bono = (getEdad() - 25) * 100;
+	        }
+
+	        System.out.println("Empleado Por Horas");
+	        System.out.println("Nombre: " + getNombre());
+	        System.out.println("Bono: $" + bono);
+	    }
+		
+}
+
+

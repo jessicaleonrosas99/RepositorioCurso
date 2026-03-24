@@ -1,0 +1,58 @@
+package com.mx.Alumnos;
+
+import java.util.ArrayList;
+import java.util.List;
+
+public class Principal {
+
+	public static void main(String[] args) {
+		
+		//Instancias
+		Alumno alum1 = new Alumno("Jessica", "CUH", 18, 5453, 7713910643L);
+		Alumno alum2 = new Alumno("Jose", "CUH", 20, 5454, 77135678320L);
+		Alumno alum3 = new Alumno("Sam", "CUH", 21, 3221, 7716754321L);
+		
+		//Creacion de una lista
+		List<Alumno> lista = new ArrayList<Alumno>();
+		
+		//Objeto auxiliar
+		Alumno alumn = null;
+	
+		//Agregar elementos a la lista
+		lista.add(alum1);
+		lista.add(alum2);
+		lista.add(alum3);
+		
+		//Imprimir
+		System.out.println(lista);
+		
+		//METODOS
+		//BUSCAR
+		System.out.println("BUSQUEDA");
+		alumn = lista.get(0);
+		System.out.println("Este es el alumno encontrado\n" + alumn);
+		
+		//EDITAR
+		System.out.println("EDITAR");
+		alumn = lista.get(1);
+		alumn.setEdad(19);
+		alumn.setMatricula(1111);
+		System.out.println("Alumno editado\n" + alumn);
+		
+		//ELIMINAR
+		System.out.println("ELIMINAR");
+		lista.remove(1);
+		System.out.println("lista actualizada\n" + lista);
+		
+		//LIMPIAR LA LISTA
+		lista.clear();
+		if(lista.isEmpty()) {
+			System.out.println("Esta lista esta vacia");
+		}else {
+			System.out.println("Esta es lista\n" + lista);
+		}
+		
+
+	}
+
+}

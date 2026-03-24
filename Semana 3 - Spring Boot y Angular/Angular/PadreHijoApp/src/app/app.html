@@ -1,0 +1,55 @@
+<main class="main">
+  <div class="content">
+    <div class="right-side">
+      <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+        <div class="container-fluid">
+          <div class="collapse navbar-collapse" id="navbarColor01">
+            <ul class="navbar-nav me-auto">
+              <li class="nav-item"></li>
+
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  data-bs-toggle="dropdown"
+                  href="#"
+                  role="button"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                  >Padres</a
+                >
+                <div class="dropdown-menu">
+                  <a class="dropdown-item" href="listarPadre">Listar</a>
+                  <div class="dropdown-divider"></div>
+                  <a class="dropdown-item" href="guardarPadre">Guardar</a>
+                </div>
+              </li>
+              <li class="nav-item dropdown">
+                <a
+                  class="nav-link dropdown-toggle"
+                  data-bs-toggle="dropdown"
+                  href="#"
+                  role="button"
+                  aria-haspopup="true"
+                  aria-expanded="false"
+                  >Hijos</a
+                >
+                <div class="dropdown-menu">
+                  <a class="dropdown-item" href="listarHijos">Listar</a>
+                  <div class="dropdown-divider"></div>
+                  <a class="dropdown-item" href="guardarHijos">Guardar</a>
+                </div>
+              </li>
+            </ul>
+
+            <form class="d-flex">
+              <input class="form-control me-sm-2" type="search" placeholder="Search" />
+              <button class="btn btn-secondary my-2 my-sm-0" type="submit">Search</button>
+            </form>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </div>
+</main>
+
+<router-outlet />

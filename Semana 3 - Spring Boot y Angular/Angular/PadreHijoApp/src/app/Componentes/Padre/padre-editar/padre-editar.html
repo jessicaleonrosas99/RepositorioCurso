@@ -1,0 +1,46 @@
+<div class="container">
+  <div class="card">
+    <div class="car-header"><h1>Registrar Padres</h1></div>
+      <div class="card-body">
+        <th>Ingresa los datos del nuevo Padre</th>
+
+        <form>
+          <div class="form-group">
+            <label form="idPadre">ID PADRE</label>
+            <input type="number" name="idPadre", class="form-control", placeholder="Ingresa el id del padre "
+              [(ngModel)]="padre.idPadre">
+          </div>
+
+          <div class="form-group">
+            <label form="nombre">NOMBRE</label>
+            <input type="text" name="nombre", class="form-control", placeholder="Ingresa el nombre del padre"
+              [(ngModel)]="padre.nombre">
+          </div>
+
+          <div class="form-group">
+            <label form="apellido">APELLIDO</label>
+            <input type="text" name="apellido", class="form-control", placeholder="Ingresa el apellido del padre"
+              [(ngModel)]="padre.apellido">
+          </div>
+
+          <div class="form-group">
+            <label form="edad">EDAD</label>
+            <input type="number" name="edad", class="form-control", placeholder="Ingresa la edad del padre"
+              [(ngModel)]="padre.edad">
+          </div>
+
+          <div class="form-group">
+            <label form="trabajo">TRABAJO</label>
+            <input type="text" name="trabajo", class="form-control", placeholder="Ingresa el trabajo del padre "
+              [(ngModel)]="padre.trabajo"> <!--habla a la entidad,lo que recibe!-->
+          </div>
+
+          <div>
+            <button type="button" class="btn btn-success" (click)="editarPadre()">Guardar</button>
+          </div>
+
+        </form>
+    </div>
+  </div>
+</div>
+

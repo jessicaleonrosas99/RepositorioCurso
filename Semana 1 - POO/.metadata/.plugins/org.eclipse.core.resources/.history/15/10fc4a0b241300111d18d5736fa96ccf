@@ -1,0 +1,27 @@
+package com.mx.ClaseAbstracta;
+
+public class Medico extends Profesionista {
+
+	private String especialidad;
+	private String consultorio;
+	private double costoConsulta;
+	
+	@Override
+	public void trabajar() {
+		System.out.println("trabajo turnos nocturnos");
+		
+		
+	}
+	public Medico() {
+		
+	}
+	public Medico(String nombre, String apellido, int edad, int cedula, String universidad, int experiencia,
+			String especialidad, String consultorio, double costoConsulta) {
+		super(nombre, apellido, edad, cedula, universidad, experiencia);
+		this.especialidad = especialidad;
+		this.consultorio = consultorio;
+		this.costoConsulta = costoConsulta;
+	}
+	
+
+}
